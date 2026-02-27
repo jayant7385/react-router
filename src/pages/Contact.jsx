@@ -1,0 +1,17 @@
+import React from 'react'
+import { useNavigate } from 'react-router-dom'
+
+function Contact() {
+  let navigate = useNavigate()
+  return (
+    <div>
+    <h1>Contact</h1>
+    <div className='contact-info'>
+      <button onClick={()=>navigate('info')}>Contact Info</button>
+      <button onClick={()=>navigate('form')}>Contact Form</button>
+    </div>
+    </div>
+  )
+}
+
+export default Contact
